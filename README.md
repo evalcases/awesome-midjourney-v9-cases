@@ -10,7 +10,7 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-08  
 **On EvalCases:** https://www.evalcases.com/models/midjourney-v9
 
-## Cases (24)
+## Cases (25)
 
 <table>
 <tr>
@@ -47,6 +47,9 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/midjourney-v9-4k-portrait-detail-closeups"><img src="assets/thumbs/midjourney-v9-4k-portrait-detail-closeups.jpg" width="200" alt="Close-Up Detail Shots of a 4K Midjourney V9 Portrait"></a><br><a href="cases/midjourney-v9-4k-portrait-detail-closeups.md">Close-Up Detail Shots of a 4K Midjourney V9 Portrait</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artedeingenio-midjourney-v9-childrens-book"><img src="assets/thumbs/artedeingenio-midjourney-v9-childrens-book.jpg" width="200" alt="Children's book floating story scenes"></a><br><a href="cases/artedeingenio-midjourney-v9-childrens-book.md">Children's book floating story scenes</a> · 👍 44</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bri-guy-ai-midjourney-v9-monstrous-mask"><img src="assets/thumbs/bri-guy-ai-midjourney-v9-monstrous-mask.jpg" width="200" alt="Monstrous mask side profile"></a><br><a href="cases/bri-guy-ai-midjourney-v9-monstrous-mask.md">Monstrous mask side profile</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/muse62306754-midjourney-v9-christmas-girl"><img src="assets/thumbs/muse62306754-midjourney-v9-christmas-girl.jpg" width="200" alt="Anime Girl in a Christmas Street"></a><br><a href="cases/muse62306754-midjourney-v9-christmas-girl.md">Anime Girl in a Christmas Street</a> · 👍 50</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-tabby-cat-floating-overhead"><img src="assets/thumbs/woman-and-tabby-cat-floating-overhead.jpg" width="200" alt="Woman and tabby cat floating overhead"></a><br><a href="cases/woman-and-tabby-cat-floating-overhead.md">Woman and tabby cat floating overhead</a> · 👍 17</td>
 </tr>
 </table>
