@@ -10,14 +10,14 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-08  
 **On EvalCases:** https://www.evalcases.com/models/midjourney-v9
 
-## Cases (23)
+## Cases (24)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/midjourney-v9-cyberpunk-corpo-aesthetic"><img src="assets/thumbs/midjourney-v9-cyberpunk-corpo-aesthetic.jpg" width="200" alt="Cyberpunk corporate Lacoste-style logo set"></a><br><a href="cases/midjourney-v9-cyberpunk-corpo-aesthetic.md">Cyberpunk corporate Lacoste-style logo set</a> · 👍 6.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ciri-witcher-style-portrait-set"><img src="assets/thumbs/ciri-witcher-style-portrait-set.jpg" width="200" alt="Witcher Ciri portrait set in a personal style"></a><br><a href="cases/ciri-witcher-style-portrait-set.md">Witcher Ciri portrait set in a personal style</a> · 👍 2.2k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/midjourney-v9-brand-web-imagery"><img src="assets/thumbs/midjourney-v9-brand-web-imagery.jpg" width="200" alt="Midjourney V9 brand imagery for web design"></a><br><a href="cases/midjourney-v9-brand-web-imagery.md">Midjourney V9 brand imagery for web design</a> · 👍 352</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/glitter-11924-midjourney-v9-beauty"><img src="assets/thumbs/glitter-11924-midjourney-v9-beauty.jpg" width="200" alt="即兴提示词的美人成片"></a><br><a href="cases/glitter-11924-midjourney-v9-beauty.md">即兴提示词的美人成片</a> · 👍 606</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/glitter-11924-midjourney-v9-beauty"><img src="assets/thumbs/glitter-11924-midjourney-v9-beauty.jpg" width="200" alt="即兴提示词的美人成片"></a><br><a href="cases/glitter-11924-midjourney-v9-beauty.md">即兴提示词的美人成片</a> · 👍 610</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seafoam-taxi-and-woman-under-overpass"><img src="assets/thumbs/seafoam-taxi-and-woman-under-overpass.jpg" width="200" alt="Woman with seafoam bubble taxi under wet overpasses"></a><br><a href="cases/seafoam-taxi-and-woman-under-overpass.md">Woman with seafoam bubble taxi under wet overpasses</a> · 👍 294</td>
@@ -32,8 +32,8 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nunday-4k-character-portraits"><img src="assets/thumbs/nunday-4k-character-portraits.jpg" width="200" alt="Nunday 4K portraits of masked and veiled characters"></a><br><a href="cases/nunday-4k-character-portraits.md">Nunday 4K portraits of masked and veiled characters</a> · 👍 203</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aidenguoai-midjourney-v9-sketch-to-render"><img src="assets/thumbs/aidenguoai-midjourney-v9-sketch-to-render.jpg" width="200" alt="Sketch left to Midjourney V9 render right"></a><br><a href="cases/aidenguoai-midjourney-v9-sketch-to-render.md">Sketch left to Midjourney V9 render right</a> · 👍 143</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/marble-bust-portrait-sculpture"><img src="assets/thumbs/marble-bust-portrait-sculpture.jpg" width="200" alt="Marble bust portrait sculpture"></a><br><a href="cases/marble-bust-portrait-sculpture.md">Marble bust portrait sculpture</a> · 👍 201</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aidenguoai-midjourney-v9-sketch-to-render"><img src="assets/thumbs/aidenguoai-midjourney-v9-sketch-to-render.jpg" width="200" alt="Sketch left to Midjourney V9 render right"></a><br><a href="cases/aidenguoai-midjourney-v9-sketch-to-render.md">Sketch left to Midjourney V9 render right</a> · 👍 141</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aston-martin-gallery-midjourney"><img src="assets/thumbs/aston-martin-gallery-midjourney.jpg" width="200" alt="Aston Martin cars in Midjourney V9 gallery"></a><br><a href="cases/aston-martin-gallery-midjourney.md">Aston Martin cars in Midjourney V9 gallery</a> · 👍 113</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pearls-petals-spun-light-collection"><img src="assets/thumbs/pearls-petals-spun-light-collection.jpg" width="200" alt="Pearls petals and spun light collection"></a><br><a href="cases/pearls-petals-spun-light-collection.md">Pearls petals and spun light collection</a> · 👍 170</td>
 </tr>
@@ -45,7 +45,8 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/midjourney-v9-4k-portrait-detail-closeups"><img src="assets/thumbs/midjourney-v9-4k-portrait-detail-closeups.jpg" width="200" alt="Close-Up Detail Shots of a 4K Midjourney V9 Portrait"></a><br><a href="cases/midjourney-v9-4k-portrait-detail-closeups.md">Close-Up Detail Shots of a 4K Midjourney V9 Portrait</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bri-guy-ai-midjourney-v9-monstrous-mask"><img src="assets/thumbs/bri-guy-ai-midjourney-v9-monstrous-mask.jpg" width="200" alt="Monstrous mask side profile"></a><br><a href="cases/bri-guy-ai-midjourney-v9-monstrous-mask.md">Monstrous mask side profile</a> · 👍 50</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artedeingenio-midjourney-v9-childrens-book"><img src="assets/thumbs/artedeingenio-midjourney-v9-childrens-book.jpg" width="200" alt="Children's book floating story scenes"></a><br><a href="cases/artedeingenio-midjourney-v9-childrens-book.md">Children's book floating story scenes</a> · 👍 44</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bri-guy-ai-midjourney-v9-monstrous-mask"><img src="assets/thumbs/bri-guy-ai-midjourney-v9-monstrous-mask.jpg" width="200" alt="Monstrous mask side profile"></a><br><a href="cases/bri-guy-ai-midjourney-v9-monstrous-mask.md">Monstrous mask side profile</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-tabby-cat-floating-overhead"><img src="assets/thumbs/woman-and-tabby-cat-floating-overhead.jpg" width="200" alt="Woman and tabby cat floating overhead"></a><br><a href="cases/woman-and-tabby-cat-floating-overhead.md">Woman and tabby cat floating overhead</a> · 👍 17</td>
 </tr>
 </table>
