@@ -9,7 +9,7 @@ A Midjourney V9 brand still the author used as web-design imagery, calling it th
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@i](https://x.com/i) |
-| Original post | 27k views · 352 likes · 17 reposts · 526 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 38k views · 455 likes · 23 reposts · 691 bookmarks · 11 replies (as of 2026-12-15) |
 
 ## Output
 

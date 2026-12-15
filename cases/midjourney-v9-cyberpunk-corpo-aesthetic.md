@@ -9,7 +9,7 @@ A Midjourney V9 board of cyberpunk corporate aesthetics, including neon Lacoste-
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@The_Sycomore](https://x.com/The_Sycomore) |
-| Original post | 180k views · 6.3k likes · 340 reposts · 3.7k bookmarks · 105 replies (as of 2026-12-14) |
+| Original post | 366k views · 11k likes · 566 reposts · 6.2k bookmarks · 161 replies (as of 2026-12-15) |
 
 ## Output
 
