@@ -9,7 +9,7 @@ A Midjourney V9 still collection of pearls, petals and spun light.
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@StellaGrokStar](https://x.com/StellaGrokStar) |
-| Original post | 2.5k views · 170 likes · 19 reposts · 16 bookmarks · 26 replies (as of 2026-12-14) |
+| Original post | 3.2k views · 204 likes · 23 reposts · 17 bookmarks · 32 replies (as of 2026-12-15) |
 
 ## Output
 
