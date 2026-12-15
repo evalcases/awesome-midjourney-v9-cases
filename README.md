@@ -10,7 +10,7 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-08  
 **On EvalCases:** https://www.evalcases.com/models/midjourney-v9
 
-## Cases (33)
+## Cases (34)
 
 <table>
 <tr>
@@ -58,10 +58,11 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/colors-the-night-forgot"><img src="assets/thumbs/colors-the-night-forgot.jpg" width="200" alt="Colors the Night Forgot: Kimono Girl Illustration"></a><br><a href="cases/colors-the-night-forgot.md">Colors the Night Forgot: Kimono Girl Illustration</a> · 👍 96</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artedeingenio-midjourney-v9-childrens-book"><img src="assets/thumbs/artedeingenio-midjourney-v9-childrens-book.jpg" width="200" alt="Children's book floating story scenes"></a><br><a href="cases/artedeingenio-midjourney-v9-childrens-book.md">Children's book floating story scenes</a> · 👍 45</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/centaur-becomes-person-riding-horse-midjourney-v9"><img src="assets/thumbs/centaur-becomes-person-riding-horse-midjourney-v9.jpg" width="200" alt="Centaur prompt rendered as a person riding a horse by Midjourney V9"></a><br><a href="cases/centaur-becomes-person-riding-horse-midjourney-v9.md">Centaur prompt rendered as a person riding a horse by Midjourney V9</a> · 👍 57</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bri-guy-ai-midjourney-v9-monstrous-mask"><img src="assets/thumbs/bri-guy-ai-midjourney-v9-monstrous-mask.jpg" width="200" alt="Monstrous mask side profile"></a><br><a href="cases/bri-guy-ai-midjourney-v9-monstrous-mask.md">Monstrous mask side profile</a> · 👍 52</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/muse62306754-midjourney-v9-christmas-girl"><img src="assets/thumbs/muse62306754-midjourney-v9-christmas-girl.jpg" width="200" alt="Anime Girl in a Christmas Street"></a><br><a href="cases/muse62306754-midjourney-v9-christmas-girl.md">Anime Girl in a Christmas Street</a> · 👍 51</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/muse62306754-midjourney-v9-christmas-girl"><img src="assets/thumbs/muse62306754-midjourney-v9-christmas-girl.jpg" width="200" alt="Anime Girl in a Christmas Street"></a><br><a href="cases/muse62306754-midjourney-v9-christmas-girl.md">Anime Girl in a Christmas Street</a> · 👍 51</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-tabby-cat-floating-overhead"><img src="assets/thumbs/woman-and-tabby-cat-floating-overhead.jpg" width="200" alt="Woman and tabby cat floating overhead"></a><br><a href="cases/woman-and-tabby-cat-floating-overhead.md">Woman and tabby cat floating overhead</a> · 👍 18</td>
 </tr>
 </table>
