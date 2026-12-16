@@ -9,7 +9,7 @@ Nine tall, highly detailed fantasy character portraits with intricate textures, 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Ror_Fly](https://x.com/Ror_Fly) |
-| Original post | 8.5k views · 235 likes · 11 reposts · 75 bookmarks · 14 replies (as of 2026-12-15) |
+| Original post | 8.7k views · 236 likes · 11 reposts · 76 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 
