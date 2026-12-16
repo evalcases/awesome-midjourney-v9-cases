@@ -9,7 +9,7 @@ A multi-image Aston Martin gallery rendered with Midjourney V9.
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@lloydcreates](https://x.com/lloydcreates) |
-| Original post | 14k views · 305 likes · 9 reposts · 128 bookmarks · 12 replies (as of 2026-12-15) |
+| Original post | 16k views · 309 likes · 9 reposts · 130 bookmarks · 12 replies (as of 2026-12-16) |
 
 ## Output
 
