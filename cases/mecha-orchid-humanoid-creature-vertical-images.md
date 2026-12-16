@@ -9,7 +9,7 @@ Twelve tall vertical images of a mecha-orchid humanoid creature walking, with vi
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Ror_Fly](https://x.com/Ror_Fly) |
-| Original post | 8.9k views · 326 likes · 24 reposts · 189 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 15k views · 528 likes · 43 reposts · 322 bookmarks · 21 replies (as of 2026-12-16) |
 
 ## Prompt
 

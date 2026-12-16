@@ -9,7 +9,7 @@ Four portraits dominated by red: a child in a fluffy red hood, a face framed by 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@gizakdag](https://x.com/gizakdag) |
-| Original post | 5.8k views · 128 likes · 5 reposts · 16 bookmarks · 5 replies (as of 2026-12-15) |
+| Original post | 7.7k views · 160 likes · 6 reposts · 18 bookmarks · 6 replies (as of 2026-12-16) |
 
 ## Output
 

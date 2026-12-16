@@ -9,7 +9,7 @@ Seven vertical images in an infrared astronomy style: glowing orange and blue ne
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@martianprompts](https://x.com/martianprompts) |
-| Original post | 15k views · 542 likes · 58 reposts · 140 bookmarks · 6 replies (as of 2026-12-15) |
+| Original post | 30k views · 1k likes · 109 reposts · 276 bookmarks · 11 replies (as of 2026-12-16) |
 
 ## Output
 

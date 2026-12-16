@@ -9,7 +9,7 @@ Eleven portraits of Yennefer of Vengerberg from The Witcher: a dark-haired woman
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@astronomerozge1](https://x.com/astronomerozge1) |
-| Original post | 8.3k views · 749 likes · 84 reposts · 194 bookmarks · 3 replies (as of 2026-12-15) |
+| Original post | 19k views · 1.3k likes · 140 reposts · 303 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 
