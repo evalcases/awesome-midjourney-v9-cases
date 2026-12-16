@@ -9,7 +9,7 @@ An anime-style illustration of a girl sitting on a windowsill reading a book, ma
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@K293310](https://x.com/K293310) |
-| Original post | 2k views · 181 likes · 16 reposts · 6 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 2.3k views · 186 likes · 17 reposts · 7 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 

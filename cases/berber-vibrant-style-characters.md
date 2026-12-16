@@ -9,7 +9,7 @@ A set of 20 images in a 'Berber Vibrant' style: people, animals, vehicles and ob
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@MaxVOAO](https://x.com/MaxVOAO) |
-| Original post | 7.5k views · 221 likes · 11 reposts · 71 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 7.8k views · 223 likes · 12 reposts · 72 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Output
 
