@@ -9,7 +9,7 @@ Four Midjourney V9 character sheets, each showing a full-body front view beside 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@imhealmachine](https://x.com/imhealmachine) |
-| Original post | 6.1k views · 174 likes · 15 reposts · 122 bookmarks · 5 replies (as of 2026-12-16) |
+| Original post | 6.2k views · 175 likes · 15 reposts · 124 bookmarks · 5 replies (as of 2026-12-17) |
 
 ## Prompt
 
