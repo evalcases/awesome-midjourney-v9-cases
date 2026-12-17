@@ -9,7 +9,7 @@ Part III of an illustration series of Harry Potter characters in a stylized, pai
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@AleRVG](https://x.com/AleRVG) |
-| Original post | 20k views · 623 likes · 68 reposts · 187 bookmarks · 8 replies (as of 2026-12-16) |
+| Original post | 40k views · 1.2k likes · 170 reposts · 362 bookmarks · 11 replies (as of 2026-12-17) |
 
 ## Output
 
