@@ -9,7 +9,7 @@
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@aidenguoai](https://x.com/aidenguoai) |
-| Original post | 6.7k views · 144 likes · 6 reposts · 48 bookmarks · 14 replies (as of 2026-12-16) |
+| Original post | 6.7k views · 144 likes · 6 reposts · 48 bookmarks · 14 replies (as of 2026-12-17) |
 
 ## Output
 
