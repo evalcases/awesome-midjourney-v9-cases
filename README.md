@@ -80,7 +80,7 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bri-guy-ai-midjourney-v9-monstrous-mask"><img src="assets/thumbs/bri-guy-ai-midjourney-v9-monstrous-mask.jpg" width="200" alt="Monstrous mask side profile"></a><br><a href="cases/bri-guy-ai-midjourney-v9-monstrous-mask.md">Monstrous mask side profile</a> · 👍 52</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/muse62306754-midjourney-v9-christmas-girl"><img src="assets/thumbs/muse62306754-midjourney-v9-christmas-girl.jpg" width="200" alt="Anime Girl in a Christmas Street"></a><br><a href="cases/muse62306754-midjourney-v9-christmas-girl.md">Anime Girl in a Christmas Street</a> · 👍 51</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/muse62306754-midjourney-v9-christmas-girl"><img src="assets/thumbs/muse62306754-midjourney-v9-christmas-girl.jpg" width="200" alt="Anime Girl in a Christmas Street"></a><br><a href="cases/muse62306754-midjourney-v9-christmas-girl.md">Anime Girl in a Christmas Street</a> · 👍 52</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-and-tabby-cat-floating-overhead"><img src="assets/thumbs/woman-and-tabby-cat-floating-overhead.jpg" width="200" alt="Woman and tabby cat floating overhead"></a><br><a href="cases/woman-and-tabby-cat-floating-overhead.md">Woman and tabby cat floating overhead</a> · 👍 18</td>
 </tr>
 </table>
