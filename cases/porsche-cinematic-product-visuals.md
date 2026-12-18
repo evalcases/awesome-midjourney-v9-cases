@@ -9,7 +9,7 @@ Ten cinematic product images: Porsche cars silhouetted against red and blue grad
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@lloydcreates](https://x.com/lloydcreates) |
-| Original post | 9.4k views · 251 likes · 13 reposts · 84 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 11k views · 252 likes · 13 reposts · 84 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 
