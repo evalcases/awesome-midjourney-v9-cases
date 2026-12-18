@@ -9,7 +9,7 @@ Eighteen photoreal fashion images styled as a futuristic Nike campaign: athletes
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@azed_ai](https://x.com/azed_ai) |
-| Original post | 20k views · 617 likes · 41 reposts · 258 bookmarks · 19 replies (as of 2026-12-17) |
+| Original post | 20k views · 620 likes · 42 reposts · 259 bookmarks · 19 replies (as of 2026-12-18) |
 
 ## Output
 
