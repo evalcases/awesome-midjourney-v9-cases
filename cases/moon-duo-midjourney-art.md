@@ -9,7 +9,7 @@ Two tall, slender alien-like creatures under a huge moon, made with Midjourney v
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@aat_ai40683](https://x.com/aat_ai40683) |
-| Original post | 3k views · 124 likes · 15 reposts · 10 bookmarks · 25 replies (as of 2026-12-17) |
+| Original post | 3k views · 125 likes · 15 reposts · 10 bookmarks · 25 replies (as of 2026-12-18) |
 
 ## Output
 
