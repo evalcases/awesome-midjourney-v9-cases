@@ -9,7 +9,7 @@ Editorial Midjourney V9 shots of the Merchants of Peace mecha-anime ensemble.
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@KenseiStudio](https://x.com/KenseiStudio) |
-| Original post | 6.9k views · 308 likes · 38 reposts · 142 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 7k views · 308 likes · 38 reposts · 142 bookmarks · 4 replies (as of 2026-12-18) |
 
 ## Output
 
