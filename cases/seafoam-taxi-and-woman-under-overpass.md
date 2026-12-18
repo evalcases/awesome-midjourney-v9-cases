@@ -11,6 +11,12 @@ A Wes Anderson–leaning still: short-haired woman in seafoam jacket checks her 
 | Author | [@i](https://x.com/i) |
 | Original post | 12k views · 335 likes · 28 reposts · 247 bookmarks · 19 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw
+```
+
 ## Output
 
 [![Woman with seafoam bubble taxi under wet overpasses](https://files.evalcases.com/cases/seafoam-taxi-and-woman-under-overpass/x-image-368e773a539b.jpg)](https://www.evalcases.com/cases/seafoam-taxi-and-woman-under-overpass)
