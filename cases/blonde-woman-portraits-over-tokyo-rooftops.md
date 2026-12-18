@@ -9,7 +9,7 @@ Four cinematic portrait photos of a blonde woman in a dark jacket, looking over 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) |
-| Original post | 7.4k views · 68 likes · 3 reposts · 35 bookmarks · 3 replies (as of 2026-12-18) |
+| Original post | 7.7k views · 68 likes · 3 reposts · 35 bookmarks · 3 replies (as of 2026-12-18) |
 
 ## Prompt
 
