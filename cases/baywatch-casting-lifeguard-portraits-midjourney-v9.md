@@ -9,7 +9,7 @@ Twelve vertical Midjourney v9 portraits in the style of 1990s Baywatch promo sti
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@techhalla](https://x.com/techhalla) |
-| Original post | 4.1k views · 89 likes · 6 reposts · 53 bookmarks · 9 replies (as of 2026-12-18) |
+| Original post | 31k views · 475 likes · 26 reposts · 311 bookmarks · 28 replies (as of 2026-12-19) |
 
 ## Prompt
 
