@@ -9,7 +9,7 @@ Seven 4K portraits for 'Nunday' of masked, veiled and helmeted characters in orn
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@ToshiArte](https://x.com/ToshiArte) |
-| Original post | 5.6k views · 231 likes · 20 reposts · 19 bookmarks · 46 replies (as of 2026-12-18) |
+| Original post | 5.6k views · 232 likes · 20 reposts · 20 bookmarks · 46 replies (as of 2026-12-19) |
 
 ## Output
 
