@@ -9,7 +9,7 @@ A video panning across close-up details of a 4K portrait of a woman with wet hai
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@caravfxaigc](https://x.com/caravfxaigc) |
-| Original post | 5.6k views · 68 likes · 3 reposts · 25 bookmarks · 10 replies (as of 2026-12-18) |
+| Original post | 5.7k views · 69 likes · 3 reposts · 25 bookmarks · 10 replies (as of 2026-12-19) |
 
 ## Output
 

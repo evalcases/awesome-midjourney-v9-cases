@@ -9,7 +9,7 @@ Eight photos of the same woman with long dark hair, sunglasses and a white cropp
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@bri_guy_ai](https://x.com/bri_guy_ai) |
-| Original post | 3.4k views · 98 likes · 7 reposts · 51 bookmarks · 12 replies (as of 2026-12-18) |
+| Original post | 3.4k views · 98 likes · 7 reposts · 50 bookmarks · 12 replies (as of 2026-12-19) |
 
 ## Output
 
