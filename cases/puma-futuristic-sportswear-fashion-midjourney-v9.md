@@ -9,7 +9,7 @@ A set of futuristic sportswear fashion images made with Midjourney V9 for PUMA, 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@theProcessXCII](https://x.com/theProcessXCII) |
-| Original post | 7.9k views · 307 likes · 25 reposts · 38 bookmarks · 46 replies (as of 2026-12-18) |
+| Original post | 9.6k views · 322 likes · 27 reposts · 40 bookmarks · 48 replies (as of 2026-12-19) |
 
 ## Prompt
 
