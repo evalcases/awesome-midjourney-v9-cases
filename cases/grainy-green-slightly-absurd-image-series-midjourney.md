@@ -9,7 +9,7 @@ Fifteen grainy, green-toned images of portraits, figures in green settings and s
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@juliewdesign_](https://x.com/juliewdesign_) |
-| Original post | 15k views · 524 likes · 35 reposts · 172 bookmarks · 8 replies (as of 2026-12-19) |
+| Original post | 15k views · 523 likes · 35 reposts · 173 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Output
 
