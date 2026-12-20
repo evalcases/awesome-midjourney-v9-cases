@@ -9,7 +9,7 @@ Two figures seen from behind looking over a lit city by the sea at night, made w
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@shironagasu_ai](https://x.com/shironagasu_ai) |
-| Original post | 2.1k views · 169 likes · 12 reposts · 6 bookmarks · 0 replies (as of 2026-12-19) |
+| Original post | 2.1k views · 169 likes · 12 reposts · 6 bookmarks · 0 replies (as of 2026-12-20) |
 
 ## Output
 
