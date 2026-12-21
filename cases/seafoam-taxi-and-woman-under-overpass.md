@@ -9,7 +9,7 @@ A Wes Anderson–leaning still: short-haired woman in seafoam jacket checks her 
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 334 likes · 29 reposts · 249 bookmarks · 19 replies (as of 2026-12-20) |
+| Original post | 12k views · 335 likes · 30 reposts · 251 bookmarks · 19 replies (as of 2026-12-21) |
 
 ## Prompt
 
