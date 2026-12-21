@@ -9,7 +9,7 @@ A black-and-white image of a marble bust portrait sculpture.
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@ciguleva](https://x.com/ciguleva) |
-| Original post | 8.6k views · 291 likes · 14 reposts · 23 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 8.7k views · 292 likes · 14 reposts · 23 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 
