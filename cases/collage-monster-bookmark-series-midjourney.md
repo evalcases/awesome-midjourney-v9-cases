@@ -9,7 +9,7 @@ Nine tall, narrow collage images in the style of printed bookmarks. Each centers
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Ror_Fly](https://x.com/Ror_Fly) |
-| Original post | 6.5k views · 183 likes · 17 reposts · 84 bookmarks · 13 replies (as of 2026-12-21) |
+| Original post | 6.5k views · 183 likes · 17 reposts · 84 bookmarks · 13 replies (as of 2026-12-22) |
 
 ## Output
 
