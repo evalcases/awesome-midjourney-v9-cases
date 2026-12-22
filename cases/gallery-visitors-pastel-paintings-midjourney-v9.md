@@ -9,7 +9,7 @@ Six painterly illustrations in soft pastel colors of people in coats and hats lo
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@gizakdag](https://x.com/gizakdag) |
-| Original post | 8k views · 225 likes · 18 reposts · 44 bookmarks · 4 replies (as of 2026-12-21) |
+| Original post | 8.1k views · 225 likes · 18 reposts · 44 bookmarks · 4 replies (as of 2026-12-22) |
 
 ## Output
 
