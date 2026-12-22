@@ -9,7 +9,7 @@ Six portraits of Triss Merigold from The Witcher: a red-haired woman in ornate f
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@astronomerozge1](https://x.com/astronomerozge1) |
-| Original post | 33k views · 1.1k likes · 76 reposts · 282 bookmarks · 9 replies (as of 2026-12-21) |
+| Original post | 33k views · 1.1k likes · 76 reposts · 282 bookmarks · 9 replies (as of 2026-12-22) |
 
 ## Output
 
