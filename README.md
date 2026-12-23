@@ -7,7 +7,7 @@
 The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Midjourney  
-**Released:** 2026-12-08  
+**Released:** 2026-12-09  
 **On EvalCases:** https://www.evalcases.com/models/midjourney-v9
 
 ## Cases (47)
@@ -52,7 +52,7 @@ The best real-world Midjourney V9 outputs people posted, picked by [EvalCases](h
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/marble-bust-portrait-sculpture"><img src="assets/thumbs/marble-bust-portrait-sculpture.jpg" width="200" alt="Marble bust portrait sculpture"></a><br><a href="cases/marble-bust-portrait-sculpture.md">Marble bust portrait sculpture</a> · 👍 291</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/azed-ai-midjourney-v9-retro-cel"><img src="assets/thumbs/azed-ai-midjourney-v9-retro-cel.jpg" width="200" alt="Same prompt Retro Cel on Midjourney v9"></a><br><a href="cases/azed-ai-midjourney-v9-retro-cel.md">Same prompt Retro Cel on Midjourney v9</a> · 👍 178</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gallery-visitors-pastel-paintings-midjourney-v9"><img src="assets/thumbs/gallery-visitors-pastel-paintings-midjourney-v9.jpg" width="200" alt="Pastel Paintings of Gallery Visitors Looking at Paintings"></a><br><a href="cases/gallery-visitors-pastel-paintings-midjourney-v9.md">Pastel Paintings of Gallery Visitors Looking at Paintings</a> · 👍 225</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gallery-visitors-pastel-paintings-midjourney-v9"><img src="assets/thumbs/gallery-visitors-pastel-paintings-midjourney-v9.jpg" width="200" alt="Pastel Paintings of Gallery Visitors Looking at Paintings"></a><br><a href="cases/gallery-visitors-pastel-paintings-midjourney-v9.md">Pastel Paintings of Gallery Visitors Looking at Paintings</a> · 👍 224</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/batman-portraits-midjourney"><img src="assets/thumbs/batman-portraits-midjourney.jpg" width="200" alt="Dark Red Batman Character Illustrations"></a><br><a href="cases/batman-portraits-midjourney.md">Dark Red Batman Character Illustrations</a> · 👍 217</td>
 </tr>
 <tr>
