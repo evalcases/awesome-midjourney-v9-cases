@@ -9,7 +9,7 @@
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@bri_guy_ai](https://x.com/bri_guy_ai) |
-| Original post | 2.1k views · 53 likes · 3 reposts · 8 bookmarks · 11 replies (as of 2026-12-23) |
+| Original post | 2.2k views · 53 likes · 3 reposts · 8 bookmarks · 11 replies (as of 2026-12-24) |
 
 ## Prompt
 
