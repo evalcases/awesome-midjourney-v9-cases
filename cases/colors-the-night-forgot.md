@@ -9,7 +9,7 @@ A richly patterned illustration of a dark-haired girl in a floral kimono, titled
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Narusawa_Extra](https://x.com/Narusawa_Extra) |
-| Original post | 1k views · 104 likes · 13 reposts · 6 bookmarks · 4 replies (as of 2026-12-23) |
+| Original post | 1k views · 104 likes · 13 reposts · 6 bookmarks · 4 replies (as of 2026-12-24) |
 
 ## Output
 
