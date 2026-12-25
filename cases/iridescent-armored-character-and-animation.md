@@ -9,7 +9,7 @@ popopoo01 shares a Midjourney v9 illustration of a silver-haired man in iridesce
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@popopoo01](https://x.com/popopoo01) |
-| Original post | 5.3k views · 45 likes · 1 reposts · 5 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 5.4k views · 45 likes · 1 reposts · 5 bookmarks · 0 replies (as of 2026-12-25) |
 
 ## Output
 
