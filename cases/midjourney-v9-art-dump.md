@@ -9,7 +9,7 @@ A set of Midjourney v9 illustrations and stylized portraits, including fashion f
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@JohnTTaylor](https://x.com/JohnTTaylor) |
-| Original post | 6.9k views · 379 likes · 64 reposts · 87 bookmarks · 9 replies (as of 2026-12-24) |
+| Original post | 6.9k views · 380 likes · 64 reposts · 87 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 
