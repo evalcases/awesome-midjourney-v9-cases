@@ -9,7 +9,7 @@ Nine vertical sci-fi images of a starship the size of a continent and an endless
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@JohnnyWang8802](https://x.com/JohnnyWang8802) |
-| Original post | 8.8k views · 314 likes · 23 reposts · 105 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 8.8k views · 314 likes · 23 reposts · 105 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Output
 

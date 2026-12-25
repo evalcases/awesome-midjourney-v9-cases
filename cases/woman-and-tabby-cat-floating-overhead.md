@@ -9,7 +9,7 @@ Worm's-eye view of a woman in a black turtleneck and a startled tabby with a NEK
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@i](https://x.com/i) |
-| Original post | 7.8k views · 19 likes · 0 reposts · 3 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 7.8k views · 19 likes · 0 reposts · 3 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 
