@@ -9,7 +9,7 @@ Stylized dark red and black illustrations of Batman-like armored characters, mad
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@24Kenva](https://x.com/24Kenva) |
-| Original post | 4.5k views · 216 likes · 17 reposts · 30 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 4.5k views · 216 likes · 17 reposts · 30 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 
