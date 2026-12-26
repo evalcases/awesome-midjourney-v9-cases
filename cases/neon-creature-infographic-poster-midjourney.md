@@ -9,7 +9,7 @@ A tall animated poster on a black background showing a translucent, glowing neon
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@Preda2005](https://x.com/Preda2005) |
-| Original post | 14k views · 602 likes · 72 reposts · 83 bookmarks · 81 replies (as of 2026-12-25) |
+| Original post | 14k views · 602 likes · 72 reposts · 83 bookmarks · 81 replies (as of 2026-12-26) |
 
 ## Output
 
