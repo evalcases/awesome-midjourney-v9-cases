@@ -9,7 +9,7 @@ Six stills of Ciri from The Witcher rendered in the author's personal Midjourney
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@i](https://x.com/i) |
-| Original post | 73k views · 3.1k likes · 249 reposts · 616 bookmarks · 14 replies (as of 2026-12-25) |
+| Original post | 74k views · 3.1k likes · 250 reposts · 621 bookmarks · 14 replies (as of 2026-12-26) |
 
 ## Output
 
