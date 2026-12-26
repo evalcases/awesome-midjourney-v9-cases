@@ -9,7 +9,7 @@ Four cinematic night portraits of a young woman with long dark hair in a light c
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS) |
-| Original post | 6.5k views · 54 likes · 3 reposts · 19 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 6.5k views · 54 likes · 3 reposts · 19 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Prompt
 
