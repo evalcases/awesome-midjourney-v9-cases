@@ -28,8 +28,8 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/midjourney-v9-cyberpunk-corpo-aesthetic"><img src="assets/thumbs/midjourney-v9-cyberpunk-corpo-aesthetic.jpg" width="200" alt="Cyberpunk corporate Lacoste-style logo set"></a><br><a href="cases/midjourney-v9-cyberpunk-corpo-aesthetic.md">Cyberpunk corporate Lacoste-style logo set</a> · 👍 11k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/miki-and-ronin-no-returns"><img src="assets/thumbs/miki-and-ronin-no-returns.jpg" width="200" alt="Miki and Ronin: No Returns"></a><br><a href="cases/miki-and-ronin-no-returns.md">Miki and Ronin: No Returns</a> · 👍 3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ciri-witcher-style-portrait-set"><img src="assets/thumbs/ciri-witcher-style-portrait-set.jpg" width="200" alt="Witcher Ciri portrait set in a personal style"></a><br><a href="cases/ciri-witcher-style-portrait-set.md">Witcher Ciri portrait set in a personal style</a> · 👍 3.1k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/miki-and-ronin-no-returns"><img src="assets/thumbs/miki-and-ronin-no-returns.jpg" width="200" alt="Miki and Ronin: No Returns"></a><br><a href="cases/miki-and-ronin-no-returns.md">Miki and Ronin: No Returns</a> · 👍 2.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yennefer-of-vengerberg-witcher-portraits"><img src="assets/thumbs/yennefer-of-vengerberg-witcher-portraits.jpg" width="200" alt="Portraits of Yennefer of Vengerberg from The Witcher"></a><br><a href="cases/yennefer-of-vengerberg-witcher-portraits.md">Portraits of Yennefer of Vengerberg from The Witcher</a> · 👍 1.3k</td>
 </tr>
 <tr>
