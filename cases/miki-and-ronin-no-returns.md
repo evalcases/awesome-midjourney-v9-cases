@@ -9,7 +9,7 @@ A holiday short featuring Miki and Ronin, made with Midjourney v9, Kling 4.5, an
 | Model | [Midjourney V9](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@jboogx_creative](https://x.com/jboogx_creative) |
-| Original post | 96k views · 3k likes · 199 reposts · 1.2k bookmarks · 18 replies (as of 2026-12-27) |
+| Original post | 104k views · 3.3k likes · 215 reposts · 1.3k bookmarks · 18 replies (as of 2026-12-27) |
 
 ## Output
 
