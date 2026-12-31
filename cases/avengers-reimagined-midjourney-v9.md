@@ -9,7 +9,7 @@ Eleven cinematic images reimagining Avengers characters, made with Midjourney v9
 | Model | [Midjourney V9](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@azed_ai](https://x.com/azed_ai) |
-| Original post | 48k views · 2.2k likes · 193 reposts · 521 bookmarks · 27 replies (as of 2026-12-31) |
+| Original post | 49k views · 2.2k likes · 193 reposts · 523 bookmarks · 27 replies (as of 2026-12-31) |
 
 ## Output
 
