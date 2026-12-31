@@ -9,7 +9,7 @@ A still image becomes a single-shot science-fiction scene in which a signals ope
 | Model | [Midjourney V9](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 7.9k views · 165 likes · 16 reposts · 175 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 9k views · 186 likes · 17 reposts · 197 bookmarks · 17 replies (as of 2026-12-31) |
 
 ## Prompt
 
